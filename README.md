@@ -12,6 +12,14 @@ Backend developer in Kathmandu, Nepal. I build and break things, for a living an
 - I like tinkering with systems, from low-level C/C++ to full-stack web
 - I care about clean architecture, open source and self-hosting
 
+## Community
+
+- Chair, IEEE Computer Society NCIT Student Branch Chapter
+- Webmaster, IEEE NCIT Student Branch
+- Founding member and executive, [CITC](https://citc.ncit.edu.np/)
+- Active member of IEEE and IEEE Computer Society
+- Member, NOSK (Nepal Open Source Klub)
+
 ## Projects
 
 **Apps and tools**
