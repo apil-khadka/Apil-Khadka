@@ -7,6 +7,7 @@ Backend developer in Kathmandu, Nepal. I build and break things, for a living an
 ## About
 
 - Backend developer at Saubhagya Group, and founder of [NyxiGale Studio](https://nyxigale.dev)
+- Part-time research assistant at [Phutung Research Institute](https://phutung.org.np)
 - Currently building with Kotlin, Spring Boot, PostgreSQL and Godot
 - I like tinkering with systems, from low-level C/C++ to full-stack web
 - I care about clean architecture, open source and self-hosting
