@@ -6,23 +6,45 @@ Backend developer in Kathmandu, Nepal. I build and break things, for a living an
 
 ## About
 
-- Backend developer at Saubhagya Group, and founder of [Nyxigale Labs](https://nyxigale.dev)
+- Backend developer at Saubhagya Group, and founder of [NyxiGale Studio](https://nyxigale.dev)
 - Currently building with Kotlin, Spring Boot, PostgreSQL and Godot
 - I like tinkering with systems, from low-level C/C++ to full-stack web
 - I care about clean architecture, open source and self-hosting
 
 ## Projects
 
-- [WorldWeaver](https://github.com/apil-khadka/worldweaver) - a server-authoritative multiplayer world, with the simulation in Go and thin WebGL clients
-- [PrivyLock](https://github.com/apil-khadka/PrivyLock) - a Touch ID and password app locker for macOS
-- [GazeBreak](https://github.com/apil-khadka/gazebreak) - a quiet macOS menu-bar timer for screen breaks
-- [LocalLearning](https://github.com/apil-khadka/LocalLearning) - an offline-first school learning portal for Nepal
-- [Universal Rescue Toolkit](https://github.com/apil-khadka/universal-rescue-toolkit) - a cross-platform manager for a verified Ventoy rescue toolkit
+**Apps and tools**
+- [PrivyLock](https://github.com/apil-khadka/PrivyLock) - Touch ID and password app locker for macOS
+- [GazeBreak](https://github.com/apil-khadka/gazebreak) - quiet macOS menu-bar timer for screen breaks
+- [Universal Rescue Toolkit](https://github.com/apil-khadka/universal-rescue-toolkit) - manager for a verified Ventoy rescue toolkit
+- [AichoPaicho](https://github.com/Aspiring-Creators-Nightingale/AichoPaicho) - offline-first Android app for tracking personal transactions
+- [Spashta](https://github.com/apil-khadka/Spashta) - Nepali writing tools on Gemma 4, as a web app and Chrome extension
+
+**Platforms and backends**
+- [LocalLearning](https://github.com/apil-khadka/LocalLearning) - offline-first school learning portal for Nepal
+- [Nischit](https://github.com/apil-khadka/nischit) - lab supply operations: evidence, QA, recalls and settlement
+- [Sovra](https://github.com/apil-khadka/Sovra) - TrustMesh identity interoperability prototype
+- Toura - tourist and guide booking platform ([backend](https://github.com/apil-khadka/Toura_Backend), [frontend](https://github.com/apil-khadka/Toura_Frontend))
+- Medimanage - hospital management system ([backend](https://github.com/apil-khadka/Hospital-Management-System), [frontend](https://github.com/apil-khadka/Hospital-Management-System-Frontend))
+- MedicMitra - multi-language medicine information ([backend](https://github.com/apil-khadka/MedicMitra_Backend), [frontend](https://github.com/apil-khadka/MedicMitra_Frontend))
+- [CourseManager](https://github.com/apil-khadka/Course-Manager) - online learning platform with Laravel and React
+- [AccProBook](https://github.com/apil-khadka/AccProBook) - accounting prototype built in a 48-hour hackathon
+- [Blog Manager](https://github.com/apil-khadka/Java_Blog_Manager) - Spring Boot publishing API with JWT auth
+
+**Websites**
+- [TEDxNCIT 2026](https://github.com/apil-khadka/TEDxNCIT_2026) - event website, as technical lead
+- [TEDxBhrikutimandap](https://tedxbhrikutimandap.com) - event website, as technical lead
+- [NCIT Clubs](https://github.com/apil-khadka/ncit-clubs) - directory of student clubs at NCIT
+
+**Games and experiments**
+- [WorldWeaver](https://github.com/apil-khadka/worldweaver) - server-authoritative multiplayer world, Go and WebGL
+- [Sucardi](https://github.com/apil-khadka/sucardi) - car racing game
+- [Rusty Roguelike](https://github.com/apil-khadka/rusty_rougelike) - dungeon crawler in Rust
 
 ## Research
 
 - [A Multi-Radio Audit of Subject-Dependent Performance in Recent Public WiFi CSI Datasets](https://doi.org/10.65091/icicset.v3i1.78) - lead researcher and co-author, 2026
-- [Verifying Recruitment Offers for Nepali Migrant Workers](https://doi.org/10.65091/icicset.v3i1.85) - project originator and research contributor, 2026
+- [Verifying Recruitment Offers for Nepali Migrant Workers](https://doi.org/10.65091/icicset.v3i1.85) - research contributor, 2026
 
 ## Tech Stack
 
