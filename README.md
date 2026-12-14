@@ -14,7 +14,7 @@ Backend developer in Kathmandu, Nepal. I build and break things, for a living an
 
 ## Community
 
-- Chair, IEEE Computer Society NCIT Student Branch Chapter
+- Chair, [IEEE Computer Society NCIT Student Branch Chapter](https://ieee-cs.ncit.edu.np/)
 - Webmaster, IEEE NCIT Student Branch
 - Founding member and executive, [CITC](https://citc.ncit.edu.np/)
 - Active member of IEEE and IEEE Computer Society
